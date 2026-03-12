@@ -1,10 +1,15 @@
 namespace CRUDcervezas
 {
-    public partial class Form1 : Form
+    public partial class frm_Principla : Form
     {
-        public Form1()
+        public frm_Principla()
         {
             InitializeComponent();
+        }
+
+        private void frm_Principla_Load(object sender, EventArgs e)
+        {
+
         }
     }
 }
